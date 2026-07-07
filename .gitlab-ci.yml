@@ -3,7 +3,7 @@ stages:
 
 push_main_to_github:
   stage: sync
-  image: gitlab-registry.insee.fr:443/kubernetes/images/build/node-toolbox:25
+  image: gitlab-registry.insee.fr:443/kubernetes/images/build/maven-jdk-toolbox:25
   rules:
     - if: '$CI_COMMIT_BRANCH == "main"'
   before_script:
