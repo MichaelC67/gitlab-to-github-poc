@@ -2,9 +2,10 @@ stages:
   - sync
 
 variables:
-  GITHUB_URL : https://github.com/InseeFr/Public-Enemy-Back-Office.git
+  GITHUB_URL : https://github.com/MichaelC67/gitlab-to-github-poc.git
   GITHUB_USERNAME: MichaelC67
   GITHUB_OWNER: MichaelC67
+  GITHUB_REPO: gitlab-to-github-poc
 
 push_main_to_github:
   stage: sync
